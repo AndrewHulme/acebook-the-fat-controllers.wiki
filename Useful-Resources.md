@@ -9,3 +9,6 @@ https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
 
 Heroku- github integration:
 https://devcenter.heroku.com/articles/github-integration
+
+Heroku - 5 min install video
+https://www.youtube.com/watch?v=aUW5GAFhu6s&t=19s
