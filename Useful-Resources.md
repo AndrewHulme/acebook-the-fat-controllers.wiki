@@ -6,3 +6,6 @@ https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
 
 Heroku - full guide for Rails hosting:
 https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
+
+Heroku- github integration:
+https://devcenter.heroku.com/articles/github-integration
