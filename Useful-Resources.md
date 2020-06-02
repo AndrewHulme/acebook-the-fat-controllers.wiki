@@ -5,7 +5,7 @@ Heroku - how to migrate your sqlite db to postgresql:
 https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
 
 Heroku - full guide for Rails hosting:
-https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
+https://devcenter.heroku.com/articles/getting-started-with-rails5
 
 Heroku- github integration:
 https://devcenter.heroku.com/articles/github-integration
