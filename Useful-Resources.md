@@ -3,3 +3,6 @@ https://github.com/turingschool-examples/task_manager_rails/blob/master/README.m
 
 Heroku - how to migrate your sqlite db to postgresql:
 https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
+
+Heroku - full guide for Rails hosting:
+https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
