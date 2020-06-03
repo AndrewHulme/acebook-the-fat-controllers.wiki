@@ -1,0 +1,35 @@
+alias user="User"
+alias browser="Browser / JS App"
+
+alias public="Public (BE)"
+
+alias frontend="Frontend"
+alias server="Server"
+
+alias routing="Routing (BE)"
+alias controller="Home controller (BE)"
+alias view="View (BE)"
+alias model="Model (BE)"
+alias database="database (BE)"
+alias postcontroller="Post Controller (BE)"
+alias postmodel="Post Model (BE)"
+
+
+
+user->browser: "User loads webpage"
+browser->routing: "GET Request '/'"
+routing->controller: "Requests index"
+controller->view: "Request HTML page"
+view-->controller: "HTML page"
+controller-->browser: "HTML"
+browser-->user: "Display Page"
+browser->public: "Request JS/CSS"
+public-->browser: "Update DOM with CSS/JS"
+browser->routing: "API call /posts"
+routing->postcontroller: "10 most recent posts"
+postcontroller->postmodel: "10 most recent posts"
+postmodel->database: "10 most recent posts"
+database-->postmodel: "Convert these 10 posts to objects"
+postmodel-->postcontroller: "Convert to JSON please"
+postcontroller-->browser: "Convert JSON to HTML please"
+browser-->user: "Update Page"
