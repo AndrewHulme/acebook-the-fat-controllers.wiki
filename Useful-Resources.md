@@ -1,6 +1,10 @@
 Learning Rails:
 https://github.com/turingschool-examples/task_manager_rails/blob/master/README.md
 
+Authentication using Rails:
+https://medium.com/@wintermeyer/authentication-from-scratch-with-rails-5-2-92d8676f6836
+
+
 Heroku - how to migrate your sqlite db to postgresql:
 https://devcenter.heroku.com/articles/getting-started-with-rails5#add-the-pg-gem
 
