@@ -14,8 +14,12 @@ https://devcenter.heroku.com/articles/getting-started-with-rails5
 Heroku- github integration:
 https://devcenter.heroku.com/articles/github-integration
 
-Heroku - db migrate command:
-heroku run rake db:migrate -a --acebook-the-fat-controllers
+Heroku - db migrate command (fix the deploy):
+in the terminal
+`````
+$ heroku login # follow the on screen instruction to press any key and then login to heroku via your browser
+$ heroku run rake db:migrate -a --acebook-the-fat-controllers
+`````
 
 Heroku - 5 min install video
 https://www.youtube.com/watch?v=aUW5GAFhu6s&t=19s
