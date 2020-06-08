@@ -23,3 +23,7 @@ $ heroku run rake db:migrate -a --acebook-the-fat-controllers
 
 Heroku - 5 min install video
 https://www.youtube.com/watch?v=aUW5GAFhu6s&t=19s
+
+REACT + RAILS with JWT:
+https://www.pluralsight.com/guides/token-based-authentication-with-ruby-on-rails-5-api
+https://levelup.gitconnected.com/jwt-auth-in-a-react-rails-app-8a7e6ba1ac0
